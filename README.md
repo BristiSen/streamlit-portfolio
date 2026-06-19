@@ -4,7 +4,7 @@ A clean and structured professional portfolio built using Streamlit, designed to
 
 ## 🚀 Live Portfolio
 
-👉 [Visit Portfolio](YOUR_STREAMLIT_LINK_HERE)
+👉 [Visit Portfolio](https://2imrmgrsgcwurkprabbsq2.streamlit.app/)
 
 ---
 
